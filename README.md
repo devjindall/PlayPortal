@@ -3,6 +3,9 @@
 > **Web-Based HTML5 Gaming Platform with Built-in Real-Time Multiplayer, Leaderboards, and Moderated Game Publishing.**  
 > *Final-Year B.E. Computer Science & Engineering Capstone Project.*
 
+- **Live Frontend (Vercel):** https://client-beige-nu.vercel.app
+- **Live Backend API (Render):** https://playportal-server.onrender.com/api/health
+
 ---
 
 ## 📖 Synopsis
@@ -27,9 +30,9 @@
 | Layer | Technology |
 | :--- | :--- |
 | **Frontend** | React 18, Vite, React Router v6, Tailwind CSS, Axios, Lucide Icons, Socket.IO Client |
-| **Backend** | Node.js, Express 5, Socket.IO, Multer, AdmZip, Helmet, Express Rate Limit, Express Validator |
+| **Backend** | Node.js, Express 4, Socket.IO, Multer, AdmZip, Helmet, Express Rate Limit, Express Validator |
 | **Database** | MongoDB, Mongoose ODM |
-| **Security** | JWT (JSON Web Tokens), Bcrypt Password Hashing, Iframe Sandboxing, Zip Slip Protection |
+| **Security** | JWT (JSON Web Tokens), bcryptjs Password Hashing, Iframe Sandboxing, Zip Slip Protection |
 | **Testing** | Node.js Integration & E2E Test Suite (43 tests, 100% passing) |
 
 ---
@@ -130,7 +133,7 @@ npm run dev:client
 
 ## 🔑 Demo Accounts (For Viva Evaluation)
 
-The login screen includes **1-Click Quick Demo Login buttons**:
+The login screen includes **Quick-Fill Demo Login buttons** (click a role to populate email & password, then click **Sign In**):
 
 | Role | Email | Password | Access Capabilities |
 | :--- | :--- | :--- | :--- |
